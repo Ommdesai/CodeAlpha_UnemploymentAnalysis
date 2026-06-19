@@ -132,4 +132,3 @@ This analysis highlights the impact of COVID-19 on employment across India and d
 
 Om Desai
 
-GitHub Portfolio Project
